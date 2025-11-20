@@ -1,0 +1,9 @@
+timestamp,level,message,ip
+2025-11-20 10:00:01,INFO,User login success,192.168.1.10
+2025-11-20 10:00:02,ERROR,Failed password for user,192.168.1.20
+2025-11-20 10:00:03,WARNING,High CPU usage,192.168.1.30
+2025-11-20 10:00:04,ERROR,Database connection failed,192.168.1.40
+2025-11-20 10:00:05,INFO,Normal query,192.168.1.10
+2025-11-20 10:00:06,ERROR,Another failed login attempt,192.168.1.50
+2025-11-20 10:00:07,ERROR,System error detected,192.168.1.60
+2025-11-20 10:00:04,ERROR,Failed password for invalid user,192.168.1.70

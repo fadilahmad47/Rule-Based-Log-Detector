@@ -1,0 +1,6 @@
+{
+  "anomaly_patterns": [
+    {"name": "failed_login", "regex": "Failed password", "threshold": 2, "window_minutes": 5},
+    {"name": "error_spike", "regex": "ERROR", "threshold": 3, "window_minutes": 5}
+  ]
+}
